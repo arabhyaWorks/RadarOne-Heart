@@ -1,0 +1,54 @@
+# ── Credentials & Secrets (NEVER commit) ─────────────────────────────────────
+.env
+*.env
+.env.*
+
+# Twitter cookies (session tokens — treat like passwords)
+twitter/Sementic/cookies/
+cx/cookies/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+twitter/Sementic/venv/
+
+# ── Runtime state (machine-specific, regenerated on start) ───────────────────
+cx/scheduler_state.json
+cx/stats.json
+
+# ── Logs (large, machine-specific) ───────────────────────────────────────────
+cx/logs/
+*.log
+
+# ── Noise backups (large JSONL files, keep locally) ─────────────────────────
+cx/noise/
+
+# ── Generated reports (regenerate from DB) ───────────────────────────────────
+reports/
+
+# ── Large data dumps (raw tweet data from earlier scripts) ───────────────────
+twitter/Sementic/all_tweets_data/
+twitter/Sementic/twitter_data/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
